@@ -1,0 +1,27 @@
+[package]
+name = "nexus-cog-embeddings"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Vector embeddings: pluggable text encoders and SQLite-backed vector store."
+license = "Apache-2.0"
+repository = "https://github.com/nexus-cognitive-tech/nexus-cog-embeddings"
+homepage = "https://github.com/nexus-cognitive-tech"
+authors = ["Nexus Cognitive Technologies"]
+keywords = ["embeddings", "vector", "sqlite"]
+categories = ["data-structures"]
+readme = "README.md"
+
+[dependencies]
+nexus-cog-core = { git = "https://github.com/nexus-cognitive-tech/nexus-cog-core", tag = "v0.1.0" }
+nexus-cog-storage = { path = "../nexus-cog-storage" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
+tracing = "0.1"
+chrono = { version = "0.4", features = ["serde", "clock"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+parking_lot = "0.12"
+
+[dev-dependencies]
+tempfile = "3"
