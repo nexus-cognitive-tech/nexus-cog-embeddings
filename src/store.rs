@@ -19,7 +19,7 @@
 use std::sync::Arc;
 
 use chrono::{DateTime, Utc};
-use nexus_cog_storage::{PersistenceBackend, SqlValue, StorageResult};
+use nexus_cog_storage::{PersistenceBackend, SqlValue};
 use parking_lot::Mutex;
 
 /// One stored embedding.
